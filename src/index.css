@@ -1,0 +1,45 @@
+:root {
+  --ink: #101820;
+  --paper: #1a2830;
+  --paper-2: #243640;
+  --text: #eef4f0;
+  --muted: #8aa0a4;
+  --line: #3a5058;
+  --gem: #3ec8a8;
+  --gem-dim: rgba(62, 200, 168, 0.16);
+  --gold: #e0b060;
+  --gold-dim: rgba(224, 176, 96, 0.16);
+  --copper: #d08858;
+  --copper-dim: rgba(208, 136, 88, 0.16);
+  --progress: #5cb8d4;
+  --progress-dim: rgba(92, 184, 212, 0.16);
+  --danger: #e07070;
+  --ok: #7cba86;
+  --ok-dim: rgba(124, 186, 134, 0.14);
+  --focus-ring: rgba(62, 200, 168, 0.38);
+  font-family: Iowan Old Style, Palatino, Georgia, serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--ink);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(780px 360px at 92% -8%, rgba(62, 200, 168, 0.14), transparent 54%),
+    radial-gradient(600px 300px at 8% 0%, rgba(224, 176, 96, 0.1), transparent 50%),
+    var(--ink);
+}
+
+#root { min-height: 100vh; }
+
+button, input, select, textarea { font-family: inherit; }
+button { cursor: pointer; font-family: Segoe UI, Avenir Next, system-ui, sans-serif; }
+input, select, textarea { color: var(--text); }
